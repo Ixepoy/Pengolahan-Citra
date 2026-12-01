@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.vscode/
+# Hapus tanda '#' di bawah jika folder foto wajah tidak ingin ikut dilacak Git
+database_wajah/
